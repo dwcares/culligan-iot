@@ -1,0 +1,44 @@
+{
+  "name": "culligan-iot",
+  "version": "1.0.0",
+  "description": "Node.js client for the Culligan IoT API",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "water-usage": "dotenv -- npx tsx examples/water-usage.ts"
+  },
+  "keywords": [
+    "culligan",
+    "iot",
+    "water-softener",
+    "smart-home",
+    "api-client"
+  ],
+  "author": "David Washington",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/culligan-iot.git"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/culligan-iot#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/culligan-iot/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "dotenv-cli": "^11.0.0",
+    "typescript": "^5.0.0"
+  }
+}
