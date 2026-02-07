@@ -29,11 +29,11 @@
   "author": "David Washington",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/culligan-iot.git"
+    "url": "https://github.com/dwcares/culligan-iot.git"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/culligan-iot#readme",
+  "homepage": "https://github.com/dwcares/culligan-iot#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/culligan-iot/issues"
+    "url": "https://github.com/dwcares/culligan-iot/issues"
   },
   "license": "MIT",
   "devDependencies": {
